@@ -14,7 +14,6 @@ public class HttpLogger {
     private static final Set<String> LOG_EXCLUSION_URIS = Set.of(
             "/",
             "/favicon.ico",
-            "/actuator/prometheus",
             "/actuator/health"
     );
 
